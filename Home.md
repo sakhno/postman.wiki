@@ -5,5 +5,3 @@ Pages:
 - [[2. Registration | Registration]]
 - [[3. Profile | Profile]]
 
-DataBase UML:
-- [[Database UML | Database UML]]
