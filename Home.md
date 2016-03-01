@@ -1,6 +1,4 @@
 System for tracking your parcels.
 
 Pages:
-
-[Main page]
-
+- [[1. Main page | Main page]]
