@@ -1,1 +1,1 @@
-Registration page
+![Registration](http://www.ex.ua/load/229691657)
