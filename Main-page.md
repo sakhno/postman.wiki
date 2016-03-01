@@ -1,0 +1,1 @@
+![mock upo](/Users/antonsakhno/Desktop/main_page_mockup.png)
