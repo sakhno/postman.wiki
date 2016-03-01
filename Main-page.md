@@ -1,1 +1,1 @@
-![Mock Up](http://www.ex.ua/get/229661355)
+![Mock Up](http://www.ex.ua/load/229691631)
