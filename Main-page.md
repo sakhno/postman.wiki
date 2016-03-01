@@ -1,1 +1,1 @@
-![mock upo](/Users/antonsakhno/Desktop/main_page_mockup.png)
+![Mock Up](http://www.ex.ua/get/229661355)
